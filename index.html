@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev Quiz App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-card">
+        
+        <div id="quiz-container">
+            <h2 id="question-text" class="question-header">Question goes here...</h2>
+            
+            <div id="options-container" class="option-list">
+            </div>
+
+        
+            <p id="error-message" class="error-message"></p>
+
+            <button id="submit-btn" class="submit-button">
+                Submit Answer
+            </button>
+        </div>
+
+        <div id="result-container" class="result-container">
+            <h2 class="result-header">Quiz Complete!</h2>
+            <p id="result-text" class="result-score"></p>
+            <p id="percentage-text" class="result-percentage"></p>
+            <button id="restart-btn" class="submit-button">
+                Restart Quiz
+            </button>
+        </div>
+
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
